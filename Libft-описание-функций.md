@@ -1,11 +1,14 @@
 Welcome to the 21 wiki!
 # memset
+заполняет массив символами, num байт (количество заполняемых байт в массиве)
 # bzero
 # memcpy
+копирует второй массив в первый, num байт
 # memccpy
 # memmove
 # memchr
 # memcmp
+сравнивает массивы, выводит: (str1 == str2) (0); (str1 > str2) (+); (str2 > str1) (-). num байт
 # strlen
 # strlcpy
 # strlcat
