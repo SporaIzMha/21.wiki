@@ -5,6 +5,7 @@ Welcome to the 21 wiki!
 # memcpy
 копирует второй массив в первый, num байт
 # memccpy
+копирует второй массив в первый, num байт, если есть символ (c), возвращает (NULL)
 # memmove
 # memchr
 # memcmp
