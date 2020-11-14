@@ -15,6 +15,7 @@ Welcome to the 21 wiki!
 # memcmp
 сравнивает массивы, выводит: (str1 == str2) (0); (str1 > str2) (+); (str2 > str1) (-). num байт
 # strlen
+считает количество символов в строке (массиве)
 # strlcpy
 # strlcat
 # strchr
