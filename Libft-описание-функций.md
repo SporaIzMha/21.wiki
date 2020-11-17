@@ -204,15 +204,15 @@ string ’s’ для создания новой строки (с помощь�
 Описание Выполняет итерацию списка ’lst’ и применяет функцию
 ’F’ к содержанию каждого элемента.
 # ft_lstmap
-#1. The adress of a pointer to an element.
-#2. The adress of the function used to iterate on
-the list.
-#3. The adress of the function used to delete the
-content of an element if needed.
-Return value The new list. NULL if the allocation fails.
-External functs. malloc, free
-Description Iterates the list ’lst’ and applies the function
-’f’ to the content of each element. Creates a new
-list resulting of the successive applications of
-the function ’f’. The ’del’ function is used to
-delete the content of an element if needed.
+Параметры №1. Адрес указателя на элемент.
+№2. Адрес функции, используемой для итерации
+список.
+№3. Адрес функции, используемой для удаления
+содержимое элемента при необходимости.
+Возвращаемое значение Новый список. NULL, если выделение не удалось.
+Внешние функции. malloc, бесплатно
+Описание Выполняет итерацию списка ’lst’ и применяет функцию
+’F’ к содержанию каждого элемента. Создает новый
+список, полученный в результате последовательных приложений
+функция ’f’. Функция ’del’ используется для
+при необходимости удалите содержимое элемента.
